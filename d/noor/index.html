@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<title>Zayan &amp; Alisha - Walima Invitation</title>
+<meta name="description" content="Dawat-e-Walima of Zayan Khan and Alisha Fatima. Insha Allah on Sunday, 11th April 2027, 7:00 pm to 11:00 pm at Rose Garden Banquet Hall, Andheri West, Mumbai." />
+<meta name="robots" content="noindex, nofollow" />
+<meta name="theme-color" content="#0a2620" />
+<link rel="icon" href="art/icon.png" />
+<link rel="preload" as="image" href="art/env-closed.webp" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cinzel:wght@400;500&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Noto+Nastaliq+Urdu:wght@400;600&family=Pinyon+Script&family=Alex+Brush&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="style.css?v=9" />
+</head>
+<body class="is-locked">
+
+<!-- Opening: the sealed envelope -->
+<div class="gate" id="gate">
+  <div class="scene" id="scene">
+    <img class="env env-open" src="art/env-open.webp" alt="" />
+    <div class="slip" aria-hidden="true">
+      <span class="foil">Zayan</span><i>&amp;</i><span class="foil">Alisha</span>
+    </div>
+    <img class="env-front" src="art/env-front.webp" alt="" />
+    <img class="env env-closed" src="art/env-closed.webp" alt="The invitation envelope, sealed with gold wax" />
+    <button class="seal" id="seal" aria-label="Break the seal to open the invitation"><span></span></button>
+  </div>
+  <div class="gate-top">
+    <p class="foil gate-names">Zayan &amp; Alisha</p>
+    <p class="gate-kicker">Walima Invitation</p>
+  </div>
+  <p class="gate-hint">Tap the seal to open</p>
+</div>
+
+<button class="music" id="music" aria-pressed="true">Music <b>on</b></button>
+<div class="velvet" aria-hidden="true"></div>
+<canvas class="dust" id="dust" aria-hidden="true"></canvas>
+
+<main class="page" id="page">
+
+  <!-- 1. The invitation (emerald), flips to Urdu -->
+  <section class="stage">
+    <article class="card emerald flip" id="flip" tabindex="0" aria-label="Invitation. Tap to read it in Urdu.">
+      <div class="flipper">
+        <div class="face front">
+          <div class="art"></div>
+          <div class="txt">
+            <p class="bism foil" lang="ar" dir="rtl">بِسْمِ ٱللَّٰهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ</p>
+            <p class="small it">In the name of Allah,<br />the most Beneficent, the most Merciful</p>
+            <p class="caps foil hosts">Mr. &amp; Mrs. Imran Khan</p>
+            <p class="small">request the honour of your presence on the occasion of the Walima Ceremony of their beloved son</p>
+            <h1 class="name foil">Zayan Khan</h1>
+            <p class="rel">S/o. Mr. Imran Khan</p>
+            <p class="weds"><span class="foil">weds</span></p>
+            <h1 class="name foil">Alisha Fatima</h1>
+            <p class="rel">D/o. Mr. Saleem Ahmed</p>
+          </div>
+        </div>
+        <div class="face back" lang="ur" dir="rtl">
+          <div class="art"></div>
+          <div class="txt urdu">
+            <p class="bism foil" lang="ar">بِسْمِ ٱللَّٰهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ</p>
+            <p class="u-s">بتقریبِ شادی خانہ آبادی</p>
+            <p class="u-n foil">زیان خان</p>
+            <p class="u-s">فرزند عمران خان</p>
+            <p class="u-w foil">ہمراہ</p>
+            <p class="u-n foil">علیشہ فاطمہ</p>
+            <p class="u-s">دختر سلیم احمد</p>
+            <p class="u-h foil">دعوتِ ولیمہ</p>
+            <p class="u-s">ان شاء اللہ بروز اتوار بتاریخ ۱۱ اپریل ۲۰۲۷ء</p>
+            <p class="u-s">مطابق ۴ ذوالقعدہ ۱۴۴۸ھ</p>
+            <p class="u-s">بوقت: شام ۷ بجے سے رات ۱۱ بجے تک</p>
+            <p class="u-s">بمقام: روز گارڈن بینکوئٹ ہال، اندھیری (ویسٹ)، ممبئی</p>
+            <p class="u-w foil">الداعی: جناب عمران خان</p>
+          </div>
+        </div>
+      </div>
+    </article>
+    <p class="turn" id="turn"><span class="en">Tap the card to read it in Urdu</span><span class="ur" lang="ur">انگریزی میں پڑھنے کے لیے کارڈ کو چھوئیں</span></p>
+  </section>
+
+  <!-- 2. Dawat-e-Walima (ivory peacock garden) -->
+  <section class="stage">
+    <article class="card ivory">
+      <div class="face">
+        <div class="art"></div>
+        <div class="txt">
+          <p class="title foil">Dawat-e-Walima</p>
+          <p class="u-t" lang="ur" dir="rtl">دعوتِ ولیمہ</p>
+          <p class="small it">Insha Allah on</p>
+          <div class="date">
+            <span class="caps">Sunday</span>
+            <b class="foil">11<sup>th</sup></b>
+            <span class="caps">April</span>
+          </div>
+          <p class="caps yr">2027</p>
+          <p class="small it">( 4th Dhul Qadah 1448 Hijri )</p>
+          <p class="small">between 7:00 p.m. to 11:00 p.m.</p>
+          <p class="venue-k foil">Venue</p>
+          <p class="caps venue">Rose Garden Banquet Hall</p>
+          <p class="small">Andheri West,<br />Mumbai</p>
+        </div>
+      </div>
+    </article>
+    <p class="links">
+      <a id="cal" href="art/walima.ics">Save the date</a>
+    </p>
+  </section>
+
+  <!-- 3. Location -->
+  <section class="stage place">
+    <p class="sec-title foil">The Venue</p>
+    <p class="caps place-name">Rose Garden Banquet Hall</p>
+    <p class="place-addr">Andheri West, Mumbai</p>
+    <div class="map">
+      <iframe title="Map of Rose Garden Banquet Hall, Andheri West, Mumbai" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=Andheri%20West%2C%20Mumbai&amp;z=15&amp;output=embed"></iframe>
+    </div>
+    <p class="links">
+      <a href="https://www.google.com/maps/search/?api=1&amp;query=Andheri%20West%2C%20Mumbai" target="_blank" rel="noopener noreferrer">Open in Maps</a>
+    </p>
+  </section>
+
+  <!-- 4. With best wishes -->
+  <section class="stage">
+    <article class="card note">
+      <div class="face">
+        <div class="art"></div>
+        <div class="txt">
+          <p class="title sm foil">With Best Wishes</p>
+          <p class="small it">from</p>
+          <p class="who-fam foil">Friends &amp; Family</p>
+        </div>
+      </div>
+    </article>
+  </section>
+
+  <!-- 5. Close -->
+  <section class="stage closing">
+    <p class="dua foil" lang="ar" dir="rtl">بَارَكَ ٱللَّٰهُ لَكُمَا وَبَارَكَ عَلَيْكُمَا<br />وَجَمَعَ بَيْنَكُمَا فِي خَيْرٍ</p>
+    <p class="dua-en">May Allah bless you both, shower His blessings upon you, and unite you in goodness.</p>
+    <p class="close-names foil">Zayan &amp; Alisha</p>
+    <p class="close-date">Sunday · 11th April 2027 · Mumbai</p>
+    <p class="sec-title foil clock-title">The Walima Begins In</p>
+    <div class="clock" id="clock" role="timer" aria-label="Time left until the Walima">
+      <div><b class="foil">--</b><span>Days</span></div><i>:</i>
+      <div><b class="foil">--</b><span>Hours</span></div><i>:</i>
+      <div><b class="foil">--</b><span>Minutes</span></div><i>:</i>
+      <div><b class="foil">--</b><span>Seconds</span></div>
+    </div>
+    <p class="links"><a href="#" id="share">Share the invitation</a></p>
+  </section>
+</main>
+
+<script src="app.js?v=9" defer></script>
+<a href="../../" style="position:fixed;left:8px;top:8px;z-index:9999;font:600 10px/1 Georgia,serif;letter-spacing:.06em;color:#f6e7c1;background:rgba(20,14,10,.62);padding:7px 9px;border-radius:4px;text-decoration:none;display:flex;align-items:center">&#8592; House of Invites</a>
+</body>
+</html>

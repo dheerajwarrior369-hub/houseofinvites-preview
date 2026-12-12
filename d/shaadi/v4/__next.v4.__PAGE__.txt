@@ -1,0 +1,7 @@
+1:"$Sreact.fragment"
+2:I[1107,["/houseofinvites-preview/d/shaadi/_next/static/chunks/150a08340a947ea6.js","/houseofinvites-preview/d/shaadi/_next/static/chunks/c00266e3a573afb6.js","/houseofinvites-preview/d/shaadi/_next/static/chunks/0587bc31f8c2489e.js"],"default"]
+3:I[35417,["/houseofinvites-preview/d/shaadi/_next/static/chunks/7dfeab42587bcc0e.js"],"OutletBoundary"]
+4:"$Sreact.suspense"
+:HL["/houseofinvites-preview/d/shaadi/_next/static/chunks/4e424e6a2d7c3b42.css","style"]
+0:{"buildId":"oy-Y1ExCdEPaYA99gUj6d","rsc":["$","$1","c",{"children":[["$","div",null,{"className":"cinzel_c7bc2977-module__g86NTG__variable","children":["$","$L2",null,{}]}],[["$","link","0",{"rel":"stylesheet","href":"/houseofinvites-preview/d/shaadi/_next/static/chunks/4e424e6a2d7c3b42.css","precedence":"next"}],["$","script","script-0",{"src":"/houseofinvites-preview/d/shaadi/_next/static/chunks/c00266e3a573afb6.js","async":true}],["$","script","script-1",{"src":"/houseofinvites-preview/d/shaadi/_next/static/chunks/0587bc31f8c2489e.js","async":true}]],["$","$L3",null,{"children":["$","$4",null,{"name":"Next.MetadataOutlet","children":"$@5"}]}]]}],"loading":null,"isPartial":false}
+5:null
